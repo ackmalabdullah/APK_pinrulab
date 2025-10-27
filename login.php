@@ -19,6 +19,7 @@
         <form action="#" class="login-form">
             <h2>Login Sistem</h2>
             <p>Silakan masuk menggunakan akun terdaftar Anda.</p>
+            <p>jangan pakai akun yang sudah terblokir</p>
 
             <div class="input-group">
                 <label for="username">Username</label>
